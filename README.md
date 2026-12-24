@@ -43,11 +43,11 @@ Evaluate model performance.
 
 Predict characters from input images.
 
-# -- Project Objective
+# Project Objective
 
 The main objective of this project is to develop a deep learning model capable of automatically recognizing handwritten characters. This demonstrates how CNNs can be applied to image classification and pattern recognition tasks.
 
-# --  Applications
+# Applications
 
 Handwritten document recognition.
 
